@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MyWebsite - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .rounded-img {
+            border-radius: 15px;
+            /* Rounded corners like your example */
+        }
+
+        .car {
+            display: flex;
+            margin-left: 15vh;
+        }
+
+        .text-center {
+            padding: 10px 20px 0px 20px;
+        }
+
+        .form {
+            width: 70%;
+            display: flex;
+            gap: 90px;
+            padding-top: 50px;
+            padding-left: 140px;
+        }
+
+        .content-left {
+            border-radius: 10px;
+            width: 60%;
+            background-color: rgba(240, 253, 255, 0.411);
+        }
+
+        .form-contact {
+            padding: 30px;
+        }
+
+        .par-1 {
+            color: gray;
+        }
+
+        .form-username {
+            padding: 10px 0;
+            display: flex;
+            gap: 10px;
+        }
+
+        .firstname,
+        .lastname,
+        .form-email,
+        .form-description,
+        .form-sumit {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+
+        .form-firstname,
+        .form-lastname {
+            width: 220px;
+            padding: 10px;
+        }
+
+        .form-email,
+        .form-description,
+        .form-sumit {
+            padding: 15px 0;
+        }
+
+        .email-1,
+        .btn-sumit,
+        .description,
+        .form-lastname,
+        .form-firstname {
+            font-weight: bold;
+            color: gray;
+            padding: 10px;
+            border: 1px solid gray;
+            border-radius: 8px;
+        }
+
+        .btn-sumit {
+            color: white;
+            background: rgb(0, 55, 255);
+        }
+
+        .content-right iframe {
+            height: 99%;
+            width: 100vh;
+            border: 0;
+        }
+
+        .footer-container {
+            background: #F5F2E9;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            text-align: center;
+            height: 30vh;
+            margin-top: 80px;
+
+        }
+
+        .footer-container p {
+            font-size: 18px;
+        }
+
+        .footer-1 {
+            display: flex;
+            flex-direction: column;
+         
+            margin-top: 28px;
+
+        }
+
+        .footer-1 h2 {
+            color: blue;
+            font-family: 'Chewy', cursive;
+        }
+
+        .footer-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 26px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">MyWebsite</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-light py-5 shadow-sm text-center">
+        <h1 class="fw-bold text-primary">Welcome to My product</h1>
+        <p class=" text-center">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+            has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of
+            type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the
+            leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the
+            release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing
+            software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+    </header>
+
+
+    <div class="container my-5">
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <img src="https://i.pinimg.com/1200x/8f/cf/56/8fcf56b9650e598c5f83af747fa989e9.jpg"
+                    class="img-fluid rounded-img" alt="Team Photo">
+            </div>
+
+            <div class="col-md-6">
+                <p>
+                    Sports are physical activities or games played for health, enjoyment, or competition, usually
+                    following set rules. They can be individual, like tennis or swimming, or team-based, like football
+                    and basketball. Sports improve physical strength, fitness, and mental well-being while also teaching
+                    discipline, teamwork, and leadership. They are enjoyed worldwide, bringing people together through
+                    major events such as the Olympics and World Cup. Besides being a source of entertainment, sports
+                    also provide career opportunities for athletes, coaches, referees, and others in the sports
+                    industry.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="car">
+
+
+        <div class="container my-5">
+            <div class="card" style="width: 18rem;">
+                <img src="/image/black.jpg" class="card-img-top" alt="Sample Image">
+                <div class="card-body">
+                    <h5 class="card-title">SilverLine Cars</h5>
+                    <p class="card-text">A car is a four-wheeled vehicle for transport, giving comfort and speed but also causing costs and pollution.</p>
+                    <a href="#" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container my-5">
+            <div class="card" style="width: 18rem;">
+                <img src="https://i.pinimg.com/736x/c3/57/81/c357818c302b627594f29df86878f3fc.jpg" class="card-img-top"
+                    alt="Sample Image">
+                <div class="card-body">
+                    <h5 class="card-title">SilverLine Cars</h5>
+                    <p class="card-text">A car is a four-wheeled vehicle for transport, giving comfort and speed but also causing costs and pollution.</p>
+                    <a href="#" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container my-5">
+            <div class="card" style="width: 18rem;">
+                <img src="/image/purple.jpg" class="card-img-top" alt="Sample Image">
+                <div class="card-body">
+                    <h5 class="card-title">SilverLine Cars</h5>
+                    <p class="card-text">A car is a four-wheeled vehicle for transport, giving comfort and speed but also causing costs and pollution.</p>
+                    <a href="#" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container my-5">
+            <div class="card" style="width: 18rem;">
+                <img src="/image/purple-black.jpg" class="card-img-top" alt="Sample Image">
+                <div class="card-body">
+                    <h5 class="card-title">SilverLine Cars</h5>
+                    <p class="card-text">A car is a four-wheeled vehicle for transport, giving comfort and speed but also causing costs and pollution.</p>
+                    <a href="#" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+
+
+    <div class="car">
+
+
+        <div class="container my-5">
+            <div class="card" style="width: 18rem;">
+                <img src="https://i.pinimg.com/1200x/2c/95/e6/2c95e6f2ac60bc46df744866c8a83c50.jpg" class="card-img-top"
+                    alt="Sample Image">
+                <div class="card-body">
+                    <h5 class="card-title">SilverLine Cars</h5>
+                    <p class="card-text">A car is a four-wheeled vehicle for transport, giving comfort and speed but also causing costs and pollution.</p>
+                    <a href="#" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container my-5">
+            <div class="card" style="width: 18rem;">
+                <img src="https://i.pinimg.com/736x/1a/92/c9/1a92c9a599f210048b1841ed064f38a9.jpg" class="card-img-top"
+                    alt="Sample Image">
+                <div class="card-body">
+                    <h5 class="card-title">SilverLine Cars</h5>
+                    <p class="card-text">A car is a four-wheeled vehicle for transport, giving comfort and speed but also causing costs and pollution.</p>
+                    <a href="#" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container my-5">
+            <div class="card" style="width: 18rem;">
+                <img src="https://i.pinimg.com/1200x/17/93/f0/1793f024123afd6019bbd3326608fa91.jpg" class="card-img-top"
+                    alt="Sample Image">
+                <div class="card-body">
+                    <h5 class="card-title">SilverLine Cars</h5>
+                    <p class="card-text">A car is a four-wheeled vehicle for transport, giving comfort and speed but also causing costs and pollution.</p>
+                    <a href="#" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container my-5">
+            <div class="card" style="width: 18rem;">
+                <img src="https://i.pinimg.com/1200x/f5/f7/68/f5f76844de5858466a3d8a4b7f37a3d5.jpg" class="card-img-top"
+                    alt="Sample Image">
+                <div class="card-body">
+                    <h5 class="card-title">SilverLine Cars</h5>
+                    <p class="card-text">A car is a four-wheeled vehicle for transport, giving comfort and speed but also causing costs and pollution.</p>
+                    <a href="#" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+
+
+    <div class="form">
+        <div class="content-left">
+            <form action="#" class="form-contact">
+                <h1 style="color: rgb(0, 145, 255);">Contact Us</h1><br>
+                <p class="par-1">
+                <h3>Address</h3>BP 511 St. 371 Phum Tropeang Chhuk (Borey Sorla) Sangkat, Tek Thla Khan Sen Sok,
+                Phnom
+                Penh CAMBODIA <img src="image/cambo.jpg" style="width: 4%;" alt=""></p>
+                <div class="form-username">
+                    <div class="firstname">
+                        <label for="firstname">First Name</label>
+                        <input class="form-firstname" type="text" id="firstname" value="First Name">
+                    </div>
+                    <div class="lastname">
+                        <label for="lastname">Last Name</label>
+                        <input class="form-lastname" type="text" id="lastname" value="Last Name">
+                    </div>
+                </div>
+                <div class="form-email">
+                    <label for="email">Email </label>
+                    <input class="email-1" type="email" id="email" value="Email">
+                </div>
+                <div class="form-description">
+                    <label for="description">Description </label>
+                    <input class="description" type="text" id="description" value="Description">
+                </div>
+                <div class="form-sumit">
+                    <input class="btn-sumit" type="submit" value="Submit">
+                </div>
+            </form>
+        </div>
+
+        <div class="content-right">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.013908328437!2d104.88050331024857!3d11.550859788601608!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951add5e2cd81%3A0x171e0b69c7c6f7ba!2sPasserelles%20num%C3%A9riques%20Cambodia%20(PNC)!5e0!3m2!1sen!2skh!4v1752743731693!5m2!1sen!2skh"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-1">
+                <h2>Socail Media</h2>
+                <div class="footer-icon">
+                    <i class='bx bxl-facebook-circle'></i>
+                    <p>Faecbook</p>
+                </div>
+                <div class="footer-icon">
+                    <i class='bx bxl-instagram-alt'></i>
+                    <p>Instagram</p>
+                </div>
+                <div class="footer-icon">
+                    <i class='bx bxl-telegram'></i>
+                    <p>Telegram</p>
+                </div>
+            </div>
+            <div class="footer-1">
+                <h2>Type of Cars</h2>
+                <p>Luxury Car</p>
+                <p>Sports Car</p>
+                <p>Hybrid Car</p>
+                <p>Orbit Cars</p>
+            </div>
+            <div class="footer-1">
+                <h2>Owner</h2>
+                <p>Nang Chhitchanut</p>
+                <p>Hut Sreypov</p>
+                <p>Lek Sinat</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
